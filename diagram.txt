@@ -1,0 +1,13 @@
+Door/Window Contact Security Grid
+=================================
+
+   +-----------------+     +-------------------+     +------------------+
+   | Reed switch arr | --> |      ESP32        | --> | Zone alerts -> D |
+   |   (INPUT)       |     |  (controller)     |     |  (OUTPUT/CLOUD)  |
+   +-----------------+     +-------------------+     +------------------+
+                                   |
+                                   v
+                            Wi-Fi / TLS / MQTT
+                                   |
+                                   v
+                        Backend (Node/Express) --> MongoDB --> Dashboard
